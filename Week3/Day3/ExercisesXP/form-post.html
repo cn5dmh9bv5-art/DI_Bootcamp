@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Exercise 2 : HTML Form #2 (POST)</title>
+</head>
+<body>
+  <h1>Exercise 2 : HTML Form #2 (POST)</h1>
+
+  <!--
+    With the POST method, the data is NOT in the URL.
+    It is sent in the body of the HTTP request.
+    To see it: open the DevTools > Network tab, click on the request,
+    then look at the "Payload" (Form Data) section :
+    name=Alon&message=Hello+world
+  -->
+  <form action="form-post.html" method="POST">
+    <label for="name">Name:</label><br>
+    <input type="text" id="name" name="name" size="20"><br><br>
+
+    <label for="message">Message:</label><br>
+    <textarea id="message" name="message" rows="6" cols="40"></textarea><br><br>
+
+    <input type="submit" value="Send">
+  </form>
+</body>
+</html>
