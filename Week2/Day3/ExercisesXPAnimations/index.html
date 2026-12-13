@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Week 2 - Day 3 - Exercises XP : Animations</title>
+  <style>
+    /* Exercise 1 */
+    p {
+      background: yellow;
+      color: red;
+    }
+
+    /* Exercise 2 */
+    #animationContainer {
+      width: 400px;
+      height: 400px;
+      position: relative;
+      background: yellow;
+    }
+
+    #animate {
+      width: 50px;
+      height: 50px;
+      position: absolute;
+      background-color: red;
+    }
+  </style>
+</head>
+<body>
+  <!-- Exercise 1 : Timer -->
+  <div id="container"></div>
+  <button id="clear">Clear Interval</button>
+
+  <hr>
+
+  <!-- Exercise 2 : Move the box -->
+  <!-- The container is renamed animationContainer because
+       id="container" is already used by Exercise 1 on this page -->
+  <div><button onclick="myMove()">Click Me</button></div>
+  <div id="animationContainer">
+    <div id="animate"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
