@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Challenge: Create a solar system</title>
+  <style>
+    body {
+      background-color: black;
+      padding: 10px;
+    }
+
+    .listPlanets {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 60px;
+    }
+
+    .planet {
+      width: 100px;
+      height: 100px;
+      border-radius: 50%;
+      text-align: center;
+      padding: 10px;
+      position: relative;
+      border: 2px solid white;
+    }
+
+    .moon {
+      position: absolute;
+      width: 30px;
+      height: 30px;
+      border-radius: 50%;
+      background: rgb(237, 237, 237);
+      border: 5px solid red;
+    }
+
+    /* A different background color for each planet */
+    .mercury { background-color: #b1adad; }
+    .venus   { background-color: #e6c27a; }
+    .earth   { background-color: #2f6fdb; }
+    .mars    { background-color: #c1440e; }
+    .jupiter { background-color: #d8ca9d; }
+    .saturn  { background-color: #e3d9a5; }
+    .uranus  { background-color: #9fe3f0; }
+    .neptune { background-color: #3e54e8; }
+  </style>
+</head>
+<body>
+
+  <section class="listPlanets"></section>
+
+  <script src="script.js"></script>
+</body>
+</html>
