@@ -1,0 +1,19 @@
+<div class="posts">
+  <% posts.forEach(function (post) { %>
+    <div class="card post-card mb-3 shadow-sm">
+      <div class="card-body">
+        <h5 class="card-title">
+          <a href="<%= post.link %>" target="_blank" rel="noopener"><%= post.title %></a>
+        </h5>
+        <p class="post-meta mb-2">
+          Published on <%= new Date(post.pubDate).toLocaleDateString() %>
+          by <strong><%= post.creator %></strong>
+          <% if (post.categories.length) { %>
+            in <%= post.categories.join(", ") %>
+          <% } %>
+        </p>
+        <p class="card-text"><%= post.content %></p>
+      </div>
+    </div>
+  <% }); %>
+</div>
