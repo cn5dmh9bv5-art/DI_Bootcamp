@@ -1,0 +1,12 @@
+{
+  "name": "math-app",
+  "version": "1.0.0",
+  "description": "Custom module with lodash",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "lodash": "^4.17.21"
+  }
+}
