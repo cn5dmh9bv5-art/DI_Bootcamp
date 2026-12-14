@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <%- include('../partials/head') %>
+</head>
+<body>
+  <%- include('../partials/header') %>
+
+  <main class="container mt-4">
+    <h1 class="mb-4">Search the facts</h1>
+
+    <div class="row g-3 mb-4">
+      <!-- Search by title -->
+      <div class="col-md-6">
+        <form action="/search/title" method="POST" class="card card-body">
+          <label for="title" class="form-label">Search by title</label>
+          <input type="text" id="title" name="title" class="form-control mb-2" placeholder="e.g. animals" required>
+          <button type="submit" class="btn btn-primary">Search</button>
+        </form>
+      </div>
+
+      <!-- Search by category -->
+      <div class="col-md-6">
+        <form action="/search/category" method="POST" class="card card-body">
+          <label for="category" class="form-label">Search by category</label>
+          <select id="category" name="category" class="form-select mb-2" required>
+            <% categories.forEach(function (category) { %>
+              <option value="<%= category %>"><%= category %></option>
+            <% }); %>
+          </select>
+          <button type="submit" class="btn btn-primary">Search</button>
+        </form>
+      </div>
+    </div>
+
+    <% if (error) { %>
+      <div class="alert alert-danger"><%= error %></div>
+    <% } %>
+    <% if (message) { %>
+      <p class="text-muted"><%= message %></p>
+    <% } %>
+
+    <%- include('../partials/posts', { posts: posts }) %>
+  </main>
+
+  <%- include('../partials/footer') %>
+</body>
+</html>
